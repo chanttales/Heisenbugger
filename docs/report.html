@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tipping point 55c4c6</title>
+<style>
+:root { color-scheme: light; --page: #fff; --ink: #191919; --soft: #666; --rule: #e4e4e4; --series: #257de0; --band: #0000001c; --code: #f5f5f5; }
+@media (prefers-color-scheme: dark) { :root { color-scheme: dark; --page: #191919; --ink: #efefef; --soft: #9c9c9c; --rule: #333; --series: #338ced; --band: #ffffff2b; --code: #242424; } }
+body { margin: 0 auto; max-width: 960px; padding: 40px 20px 64px; background: var(--page); color: var(--ink); font: 16px/1.5 system-ui, sans-serif; }
+h1 { font-size: 30px; line-height: 1.2; margin: 0 0 8px; text-wrap: balance; } h2 { font-size: 19px; margin: 40px 0 8px; } h3 { font-size: 15px; margin: 0 0 6px; }
+p { max-width: 68ch; margin: 8px 0; } .soft { color: var(--soft); }
+pre, code { font: 13px/1.5 ui-monospace, monospace; } pre { background: var(--code); padding: 12px; overflow: auto; max-height: 320px; margin: 0; }
+svg { width: 100%; height: auto; overflow: visible; margin-top: 20px; } .scroll { overflow-x: auto; } .scroll svg { min-width: 600px; }
+.grid { stroke: var(--rule); } .tick { fill: var(--soft); font-size: 12px; } .mark { fill: var(--ink); font-size: 13px; }
+.band { fill: var(--band); } .failure { stroke: var(--soft); stroke-dasharray: 3 4; } .line { fill: none; stroke: var(--series); stroke-width: 2; stroke-linejoin: round; }
+.dot line { stroke: var(--series); stroke-width: 2; opacity: .35; } .dot circle { fill: var(--series); stroke: var(--page); stroke-width: 2; } .aside { opacity: .35; } .dot .hit { fill: transparent; stroke: none; }
+.dot:focus { outline: none; } .dot:focus circle:not(.hit), .dot:hover circle:not(.hit) { r: 6.5; }
+#tip { min-height: 1.5em; margin: 0; } table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; } td, th { text-align: left; padding: 6px 12px 6px 0; border-bottom: 1px solid var(--rule); white-space: nowrap; }
+.pair { display: grid; gap: 20px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); } .pair > div { min-width: 0; }
+</style></head><body>
+<h1>It was inevitable 3.533 s before it showed</h1>
+<p>Forks taken at 18.088 s failed 38% of the time. Forks taken at 24.037 s failed 100% of the time. The failure itself (exit code 1) came at 27.570 s.</p>
+<p class="soft"><code>python3 /app/ledger.py</code> in <code>10.0.2.2:5000/python:3.13-alpine</code>, 2026-12-31T04:21:52.029Z. 40 machines in 428 s. The failure was caught in run 1 from the start.</p>
+<div class="scroll"><svg viewBox="0 0 920 340" role="img" aria-label="Chance of failure for forks taken at each moment of the run"><line class="grid" x1="52" x2="896" y1="296" y2="296"/><text class="tick" x="44" y="300" text-anchor="end">0%</text><line class="grid" x1="52" x2="896" y1="230.5" y2="230.5"/><text class="tick" x="44" y="234.5" text-anchor="end">25%</text><line class="grid" x1="52" x2="896" y1="165" y2="165"/><text class="tick" x="44" y="169" text-anchor="end">50%</text><line class="grid" x1="52" x2="896" y1="99.5" y2="99.5"/><text class="tick" x="44" y="103.5" text-anchor="end">75%</text><line class="grid" x1="52" x2="896" y1="34" y2="34"/><text class="tick" x="44" y="38" text-anchor="end">100%</text><text class="tick" x="52" y="314" text-anchor="middle">0</text><text class="tick" x="202.0647453430948" y="314" text-anchor="middle">5</text><text class="tick" x="352.1294906861896" y="314" text-anchor="middle">10</text><text class="tick" x="502.19423602928447" y="314" text-anchor="middle">15</text><text class="tick" x="652.2589813723793" y="314" text-anchor="middle">20</text><text class="tick" x="802.3237267154741" y="314" text-anchor="middle">25</text><text class="tick" x="896" y="334" text-anchor="end">seconds into the run</text><rect class="band" x="594.8694590678907" y="34" width="178.5422281857443" height="262"/><text class="mark" x="588.8694590678907" y="22" text-anchor="end">tipping point</text><line class="failure" x1="879.4509803921568" x2="879.4509803921568" y1="34" y2="296"/><text class="mark" x="873.4509803921568" y="285.52" text-anchor="end">failure shows</text><polyline class="line" points="52,258.57142857142856 413.47555490828165,258.57142857142856 594.8694590678907,197.75 773.411687253635,34"/><g class="dot" tabindex="0" data-tip="0.000 s: 1 of 7 forks failed (90% interval 5 to 47%)"><title>0.000 s: 1 of 7 forks failed (90% interval 5 to 47%)</title><line x1="52" x2="52" y1="172.6819949465035" y2="283.8460128373418"/><circle cx="52" cy="258.57142857142856" r="4.5"/><circle class="hit" cx="52" cy="258.57142857142856" r="13"/></g><g class="dot" tabindex="0" data-tip="12.044 s: 1 of 7 forks failed (90% interval 5 to 47%)"><title>12.044 s: 1 of 7 forks failed (90% interval 5 to 47%)</title><line x1="413.47555490828165" x2="413.47555490828165" y1="172.6819949465035" y2="283.8460128373418"/><circle cx="413.47555490828165" cy="258.57142857142856" r="4.5"/><circle class="hit" cx="413.47555490828165" cy="258.57142857142856" r="13"/></g><g class="dot" tabindex="0" data-tip="18.088 s: 3 of 8 forks failed (90% interval 17 to 66%)"><title>18.088 s: 3 of 8 forks failed (90% interval 17 to 66%)</title><line x1="594.8694590678907" x2="594.8694590678907" y1="124.37463787725014" y2="251.78737005132115"/><circle cx="594.8694590678907" cy="197.75" r="4.5"/><circle class="hit" cx="594.8694590678907" cy="197.75" r="13"/></g><g class="dot" tabindex="0" data-tip="24.037 s: 6 of 6 forks failed (90% interval 65 to 99%)"><title>24.037 s: 6 of 6 forks failed (90% interval 65 to 99%)</title><line x1="773.411687253635" x2="773.411687253635" y1="35.9128179785019" y2="125.21887764436416"/><circle cx="773.411687253635" cy="34" r="4.5"/><circle class="hit" cx="773.411687253635" cy="34" r="13"/></g></svg></div><p id="tip" class="soft" aria-live="polite">Chance that a machine carried on from each moment fails. Point at one for its figures.</p>
+<h2>Reproduce it</h2><p>This point holds the memory, processors and disks of the machine just after it tipped. Machines started from it fail 100% of the time, in 3.533 s.</p><pre>tipping replay pnt_2a2bf582c4ed0a764a08</pre>
+<h2>What each side looked like</h2><p class="soft"><code>tail -n 8 /run/tipping/log; ps</code></p>
+<div class="pair"><div><h3>Before, 18.088 s</h3><pre>  1.665s teller C: 200 transfers
+  1.681s teller A: 200 transfers
+  1.697s teller B: 200 transfers
+  1.712s teller D: 200 transfers
+  5.396s teller D: 400 transfers
+  5.518s teller B: 400 transfers
+  5.520s teller C: 400 transfers
+  5.565s teller A: 400 transfers
+PID   USER     TIME  COMMAND
+    1 root      0:00 sh -c while :; do sleep 3600; done
+    2 root      0:00 sleep 3600
+   12 root      0:00 sh /run/tipping/run.sh
+   13 root      0:00 sh /run/tipping/workload.sh
+   14 root      0:00 sh -c while [ ! -f /run/tipping/exit ]; do sleep 0.05; done; cat /run/tipping/exit
+   15 root      0:10 python3 /app/ledger.py
+  140 root      0:00 ps</pre></div><div><h3>After, 24.037 s</h3><pre>  5.882s teller B: 600 transfers
+  5.921s teller D: 600 transfers
+  5.924s teller C: 600 transfers
+  7.350s teller A: 800 transfers
+  7.388s teller B: 800 transfers
+  7.430s teller C: 800 transfers
+  7.454s teller D: 800 transfers
+ 10.378s AUDIT FAILED: the books hold 64007, not 64000
+PID   USER     TIME  COMMAND
+    1 root      0:00 sh -c while :; do sleep 3600; done
+    2 root      0:00 sleep 3600
+   12 root      0:00 sh /run/tipping/run.sh
+   13 root      0:00 sh /run/tipping/workload.sh
+   14 root      0:00 sh -c while [ ! -f /run/tipping/exit ]; do sleep 0.05; done; cat /run/tipping/exit
+   15 root      0:13 python3 /app/ledger.py
+  185 root      0:00 ps
+  191 root      0:00 [sleep]</pre></div></div>
+<h2>The end of the failing run's log</h2><pre>  1.665s teller C: 200 transfers
+  1.681s teller A: 200 transfers
+  1.697s teller B: 200 transfers
+  1.712s teller D: 200 transfers
+  3.723s teller A: 400 transfers
+  3.760s teller C: 400 transfers
+  3.765s teller B: 400 transfers
+  3.787s teller D: 400 transfers
+  5.849s teller A: 600 transfers
+  5.882s teller B: 600 transfers
+  5.921s teller D: 600 transfers
+  5.924s teller C: 600 transfers
+  7.350s teller A: 800 transfers
+  7.388s teller B: 800 transfers
+  7.430s teller C: 800 transfers
+  7.454s teller D: 800 transfers
+  9.431s teller A: 1000 transfers
+  9.476s teller B: 1000 transfers
+  9.513s teller C: 1000 transfers
+  9.581s teller D: 1000 transfers
+ 10.071s AUDIT FAILED: the books hold 64007, not 64000</pre>
+<h2>Every moment measured</h2><div class="scroll"><table><thead><tr><th>Moment</th><th>Failed</th><th>Rate</th><th>Against 50%</th><th></th><th>Point</th></tr></thead><tbody>
+<tr><td>0.000 s</td><td>1 of 7</td><td>14%</td><td>below</td><td></td><td><code>pnt_21304eccd9b9a97c2729</code></td></tr>
+<tr><td>12.044 s</td><td>1 of 7</td><td>14%</td><td>below</td><td></td><td><code>pnt_e6fa233e4ad7a0deb0f6</code></td></tr>
+<tr><td>18.088 s</td><td>3 of 8</td><td>38%</td><td>below (budget ran out)</td><td></td><td><code>pnt_6a76b26d9f50775d84d7</code></td></tr>
+<tr><td>24.037 s</td><td>6 of 6</td><td>100%</td><td>above</td><td></td><td><code>pnt_2a2bf582c4ed0a764a08</code></td></tr>
+</tbody></table></div>
+<script>
+const tip = document.getElementById("tip"), idle = tip.textContent;
+for (const dot of document.querySelectorAll(".dot")) {
+  for (const on of ["pointerenter", "focus"]) dot.addEventListener(on, () => (tip.textContent = dot.dataset.tip));
+  for (const off of ["pointerleave", "blur"]) dot.addEventListener(off, () => (tip.textContent = idle));
+}
+</script></body></html>

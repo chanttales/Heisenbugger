@@ -1,0 +1,19 @@
+{
+  "name": "tipping-point",
+  "version": "0.1.0",
+  "description": "Finds the instant a flaky failure became inevitable, by forking a running virtax machine from every moment of its life.",
+  "type": "module",
+  "license": "Apache-2.0",
+  "repository": { "type": "git", "url": "git+https://github.com/chanttales/Heisenbugger.git" },
+  "engines": { "node": ">=22.18" },
+  "bin": { "tipping": "./dist/cli.js" },
+  "files": ["dist", "README.md", "LICENSE"],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "check": "tsc --noEmit",
+    "test": "node --test \"test/*.test.ts\"",
+    "prepare": "npm run build"
+  },
+  "dependencies": { "virtax": "0.1.28" },
+  "devDependencies": { "@types/node": "^22.0.0", "typescript": "^5.9.0" }
+}
